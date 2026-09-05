@@ -1,3 +1,4 @@
+import Image from "next/image";
 import { projects } from "@/data/projects";
 import FadeIn from "@/components/FadeIn";
 import { FadeInStagger, FadeInItem } from "@/components/FadeInStagger";
@@ -14,8 +15,8 @@ export default function Projects() {
             Featured Projects
           </h2>
           <p className="mt-3 max-w-xl text-sm text-slate-600 dark:text-slate-400 sm:mt-4 sm:text-base">
-            A selection of recent work showcasing my skills in AI development,
-            modern web frameworks, and problem solving.
+            A selection of recent work from my GitHub — AI-powered apps and
+            creative solutions built with modern web technology.
           </p>
         </FadeIn>
 
@@ -23,24 +24,15 @@ export default function Projects() {
           {projects.map((project) => (
             <FadeInItem key={project.title}>
               <article className="group flex h-full flex-col overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm transition-all duration-300 hover:border-indigo-300 hover:shadow-lg hover:shadow-indigo-500/10 dark:border-white/10 dark:bg-white/[0.03] dark:shadow-none dark:hover:border-indigo-500/30 dark:hover:bg-white/[0.06] dark:hover:shadow-xl dark:hover:shadow-indigo-500/10">
-                <div
-                  className={`relative flex h-48 items-center justify-center bg-gradient-to-br ${project.gradient}`}
-                >
-                  <div className="absolute inset-0 bg-[radial-gradient(circle_at_30%_20%,rgba(255,255,255,0.15),transparent_60%)]" />
-                  <svg
-                    xmlns="http://www.w3.org/2000/svg"
-                    fill="none"
-                    viewBox="0 0 24 24"
-                    strokeWidth={1}
-                    stroke="currentColor"
-                    className="relative h-16 w-16 text-white/30 transition-transform duration-300 group-hover:scale-110"
-                  >
-                    <path
-                      strokeLinecap="round"
-                      strokeLinejoin="round"
-                      d="M2.25 15.75l5.159-5.159a2.25 2.25 0 013.182 0l5.159 5.159m-1.5-1.5l1.409-1.409a2.25 2.25 0 013.182 0l2.909 2.909M3.75 21h16.5A2.25 2.25 0 0022.5 18.75V5.25A2.25 2.25 0 0020.25 3H3.75A2.25 2.25 0 001.5 5.25v13.5A2.25 2.25 0 003.75 21z"
-                    />
-                  </svg>
+                <div className="relative h-48 overflow-hidden bg-slate-100 dark:bg-slate-900">
+                  <Image
+                    src={project.image}
+                    alt={`${project.title} screenshot`}
+                    fill
+                    unoptimized
+                    className="object-cover object-top transition-transform duration-300 group-hover:scale-105"
+                    sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 33vw"
+                  />
                 </div>
 
                 <div className="flex flex-1 flex-col p-5 sm:p-6">
@@ -62,15 +54,30 @@ export default function Projects() {
                     ))}
                   </div>
 
-                  <a
-                    href={project.href}
-                    className="mt-6 inline-flex w-full items-center justify-center gap-2 rounded-xl bg-gradient-to-r from-blue-600 to-purple-600 px-4 py-2.5 text-sm font-medium text-white transition-all hover:from-blue-500 hover:to-purple-500 hover:shadow-lg hover:shadow-purple-500/20"
-                  >
-                    View Project
-                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" strokeWidth={2} stroke="currentColor" className="h-4 w-4">
-                      <path strokeLinecap="round" strokeLinejoin="round" d="M13.5 6H5.25A2.25 2.25 0 003 8.25v8.25A2.25 2.25 0 005.25 18.75h13.5A2.25 2.25 0 0021 16.5V8.25m-10.5 0V6a2.25 2.25 0 012.25-2.25h3a2.25 2.25 0 012.25 2.25v2.25m-10.5 0h10.5" />
-                    </svg>
-                  </a>
+                  <div className="mt-6 flex flex-col gap-2 sm:flex-row">
+                    <a
+                      href={project.href}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="inline-flex flex-1 items-center justify-center gap-2 rounded-xl bg-gradient-to-r from-blue-600 to-purple-600 px-4 py-2.5 text-sm font-medium text-white transition-all hover:from-blue-500 hover:to-purple-500 hover:shadow-lg hover:shadow-purple-500/20"
+                    >
+                      Live Demo
+                      <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" strokeWidth={2} stroke="currentColor" className="h-4 w-4">
+                        <path strokeLinecap="round" strokeLinejoin="round" d="M13.5 6H5.25A2.25 2.25 0 003 8.25v8.25A2.25 2.25 0 005.25 18.75h13.5A2.25 2.25 0 0021 16.5V8.25m-10.5 0V6a2.25 2.25 0 012.25-2.25h3a2.25 2.25 0 012.25 2.25v2.25m-10.5 0h10.5" />
+                      </svg>
+                    </a>
+                    <a
+                      href={project.github}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="inline-flex flex-1 items-center justify-center gap-2 rounded-xl border border-slate-200 px-4 py-2.5 text-sm font-medium text-slate-700 transition-all hover:border-indigo-300 hover:bg-indigo-50 hover:text-indigo-700 dark:border-white/10 dark:text-slate-300 dark:hover:border-indigo-500/30 dark:hover:bg-indigo-500/10 dark:hover:text-indigo-400"
+                    >
+                      GitHub
+                      <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" strokeWidth={2} stroke="currentColor" className="h-4 w-4">
+                        <path strokeLinecap="round" strokeLinejoin="round" d="M17.25 6.75L22.5 12l-5.25 5.25m-10.5 0L1.5 12l5.25-5.25m7.5-3l-4.5 16.5" />
+                      </svg>
+                    </a>
+                  </div>
                 </div>
               </article>
             </FadeInItem>

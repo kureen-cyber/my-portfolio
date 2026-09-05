@@ -34,13 +34,11 @@ export default function Hero() {
         </h1>
 
         <p className="mt-5 max-w-2xl text-base leading-relaxed text-slate-700 dark:text-slate-200 sm:mt-6 sm:text-lg md:text-xl">
-          I&apos;m a{" "}
+          Creative and{" "}
           <span className="font-medium text-slate-900 dark:text-white">
-            Software AI Developer
+            dynamic professional
           </span>{" "}
-          with a Master&apos;s in Business Administration (Logistics &amp;
-          Supply Chain Management) and a Bachelor&apos;s of Science in Social
-          Work — learning to build with AI and Next.js.
+          leveraging AI to produce quality creative solutions.
         </p>
 
         <p className="mt-3 max-w-2xl text-sm leading-relaxed text-slate-500 dark:text-slate-400 sm:mt-4 sm:text-base md:text-lg">

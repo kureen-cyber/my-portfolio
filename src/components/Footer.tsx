@@ -1,7 +1,7 @@
 import { FaGithub, FaLinkedin, FaXTwitter } from "react-icons/fa6";
 
 const socialLinks = [
-  { label: "GitHub", href: "https://github.com", icon: FaGithub },
+  { label: "GitHub", href: "https://github.com/kureen-cyber", icon: FaGithub },
   { label: "LinkedIn", href: "https://linkedin.com", icon: FaLinkedin },
   { label: "Twitter", href: "https://twitter.com", icon: FaXTwitter },
 ];

@@ -87,7 +87,7 @@ export default function ContactForm() {
       `Name: ${formData.name.trim()}\nEmail: ${formData.email.trim()}\n\n${formData.message.trim()}`
     );
 
-    window.location.href = `mailto:billouinkureen@gmail.com?subject=${subject}&body=${body}`;
+    window.location.href = `mailto:billouinkureenofficial@gmail.com?subject=${subject}&body=${body}`;
 
     await new Promise((resolve) => setTimeout(resolve, 600));
 
@@ -113,7 +113,7 @@ export default function ContactForm() {
         <h3 className="text-lg font-semibold text-slate-900 dark:text-white">Message ready to send!</h3>
         <p className="mt-2 max-w-sm text-sm text-slate-600 dark:text-slate-400">
           Your email client should open shortly. If it didn&apos;t, reach me
-          directly at billouinkureen@gmail.com.
+          directly at billouinkureenofficial@gmail.com.
         </p>
         <button
           type="button"

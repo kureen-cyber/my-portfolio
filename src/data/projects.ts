@@ -3,32 +3,36 @@ export interface Project {
   description: string;
   tags: string[];
   href: string;
-  gradient: string;
+  github: string;
+  image: string;
 }
 
 export const projects: Project[] = [
   {
-    title: "My Portfolio",
+    title: "CBManagement",
     description:
-      "A modern personal portfolio built with Next.js and Tailwind CSS, showcasing my background, skills, and featured projects.",
-    tags: ["Next.js", "React", "TypeScript", "Tailwind CSS"],
-    href: "#",
-    gradient: "from-blue-600 to-indigo-700",
+      "Complete Business Management software for Caribbean small businesses — run your entire business from one place with tools for operations, clients, and growth.",
+    tags: ["Next.js", "TypeScript", "Business Management", "Vercel"],
+    href: "https://cbmanagement.vercel.app",
+    github: "https://github.com/kureen-cyber/CBManagement",
+    image: "/projects/cbmanagement.png",
   },
   {
-    title: "AI Assistant App",
+    title: "Banter",
     description:
-      "An intelligent chat application powered by AI, featuring natural language responses and a clean, responsive interface.",
-    tags: ["Next.js", "OpenAI API", "Tailwind CSS", "Vercel"],
-    href: "#",
-    gradient: "from-purple-600 to-violet-700",
+      "A communication platform for both formal and informal conversations among peers and colleagues — built for modern team collaboration.",
+    tags: ["Next.js", "TypeScript", "Communication", "Vercel"],
+    href: "https://banter-kureen-cyber.vercel.app",
+    github: "https://github.com/kureen-cyber/Banter",
+    image: "/projects/banter.png",
   },
   {
-    title: "Supply Chain Dashboard",
+    title: "Banterfolio",
     description:
-      "A data-driven logistics dashboard for tracking inventory, shipments, and supply chain performance in real time.",
-    tags: ["React", "Node.js", "Chart.js", "PostgreSQL"],
-    href: "#",
-    gradient: "from-indigo-600 to-blue-700",
+      "A vibe marketing platform for cohort builder-creators — a public showcase and Studio MVP that highlights builders who use AI and coding to ship solution-focused apps.",
+    tags: ["Next.js", "TypeScript", "AI", "Vibe Marketing"],
+    href: "https://banterfolio.vercel.app",
+    github: "https://github.com/kureen-cyber/Banterfolio",
+    image: "/projects/banterfolio.png",
   },
 ];
